@@ -1,0 +1,7 @@
+Repositorio: es la carpeta de espacio donde se almacenan los archivos, código fuente e
+historial completo de los cambios realizados en un proyecto.
+
+commit: Guarda todos los cambios realizados, permitiendo volver al estado original 
+si llega a ocurrir algún error.
+
+Push: Permite subir los archivos a un repositorio remoto.

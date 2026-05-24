@@ -1,0 +1,8 @@
+Es importante que los proyectos de software mantengan un registro de cambios
+en herramientas como Git, porque permite tener un manejo organizadoi, seguro
+y colaborativo de los proyectos. Además, permite que diferentes desarrolladores 
+modifiquen los mismos archivos al mismo tiempo sin que se le borre el trabajo al
+otro. 
+Por otro lado, facilita encontrar errores ocurrieron  en el código sin tener que
+borrar todo. También, en el momento en que se quiera regresar a una versión anterior
+esta permite realizarlo si el código actual no funciona.
