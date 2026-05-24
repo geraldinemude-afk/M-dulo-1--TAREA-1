@@ -1,0 +1,9 @@
+
+Para un desarrollador es importante saber usar la terminal para navegar
+y utilizar archivos dentro de un proyecto porque esto va a permitir que
+la información compartida por medio de una página web sea clara, facilite
+la participación de la población y reduce la desinformación al ser una
+fuente confiable. Además, esto permite que el trabajo en equipo con otros
+desarrolladores sea fácil, porque la información estará clara y ordenada,
+permitiendo entender el proyecto de forma rápida y actualizar el contenido
+ con los mínimos errores.
