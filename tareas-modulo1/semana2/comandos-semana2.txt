@@ -1,0 +1,14 @@
+ls
+cd tareas-modulo1
+mkdir semana2
+cd semana2
+touch preguntas-semana2.txt
+nano preguntas-semana2.txt
+touch comandos-semana2.txt
+nano comandos-semana2.txt
+touch reflexion-semana2.txt
+nano reflexion-semana2.txt
+cat comandos-semana2.txt
+cat reflexion-semana2.txt
+cat reflexion-semana2.txt
+pwd
